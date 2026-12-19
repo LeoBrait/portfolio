@@ -33,7 +33,7 @@ https://github.com/MeirellesLab/metagenomic_public_database
 Além de análises com dados públicos, também realizei análises com dados primários coletados em campo. Em um estudo de biomonitoramento e avaliação de integridade ambiental de riachos em uma comunidade quilombola na Bahia, compus a equipe do Laboratório de Entomologia Aquática (Leaq) da UFBA. 
 Auxiliei no contato com a comunidade quilombola, coleta dos macroinvertebrados bentônicos, análise dos dados a partir de índices bióticos e multivariados, e na comunicação dos resultados com a comunidade. O estudo deu resultado a uma dissertação de mestrado, com dois capítulos e que serão publicados em artigos científicos.
 
-O principal resultado do capítulo 1 foi que os métodos testados para coleta de macroinvertebrados bentônicos em riachos de pequeno porte não apresentaram diferenças significativas entre si, o que tem o resultado prático de baratear o custo de monitoramento ambiental em comunidades quilombolas. 
+O principal resultado do capítulo 1 foi que os métodos testados para coleta de macroinvertebrados bentônicos em riachos de pequeno porte não apresentaram diferenças significativas entre si, o que tem o resultado prático de baratear o custo de monitoramento ambiental em comunidades quilombolas.  
 ![](https://github.com/LeoBrait/macroinvertebrates_bocaina_2/blob/main/figuras/cap1/comparacao_redes/nmds_familias_bray_Editado.png)
 
 

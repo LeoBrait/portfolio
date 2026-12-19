@@ -51,6 +51,7 @@ Já para o capítulo 2, construímos um índice multimétrico, a partir do rebal
 ![](https://github.com/LeoBrait/macroinvertebrates_bocaina_2/blob/main/figuras/cap2/indice_multimetrico/indice_bocaina/indice_bocaina_imaturos_piata.png)
 
 No percurso do desenvolvimento das pesquisas com macroinvertebrados bentônicos, realizamos algumas oficinas com a comunidade quilombola, com o objetivo de apresentar os resultados obtidos e discutir sobre a importância da preservação ambiental. Abaixo, um flyer de uma das oficinas realizadas, que foi elaborado por mim, pela equipe do Leaq, e pela própria comunidade, na qual apresentamos os resultados do estudo e levamos microscópios para que a comunidade pudesse observar os macroinvertebrados bentônicos e diatomáceas coletados nos riachos da região:  
-![](images/20250706_flyer_biologia_feijao.png)
+
+![](imagens/20250706_flyer_biologia_feijao.png)
 
 

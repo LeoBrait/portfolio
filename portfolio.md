@@ -10,9 +10,9 @@ artigos científicos publicados.
 O primeiro artigo está publicado na Science of the Total Environment, no qual analisamos
 a diferença entre as comunidades microbianas de aquíferos pelo planeta e identificamos que essa diversidade é influenciada pela paisagem, mais do que por proximidade geográfica. 
 
-A seguir, um dos gráficos que auxiliei a elaborar para o artigo, e que ilustra a diferença entre comunidades microbianas em classes diferentes de aquíferos:
+A seguir, um dos gráficos que auxiliei a elaborar para o artigo, e que ilustra a diferença entre comunidades microbianas em classes diferentes de aquíferos:  
 
-[]!(https://github.com/MeirellesLab/aquifer_metagenomes/blob/master/outputs/Figures/abundant_phyla.svg)
+![](https://github.com/MeirellesLab/aquifer_metagenomes/blob/master/outputs/Figures/abundant_phyla.svg)
 
 Neste trabalho utilizamos os pacotes de geoprocessamento do R:
 - geosphere(1.514)

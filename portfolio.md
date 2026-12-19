@@ -10,6 +10,10 @@ artigos científicos publicados.
 O primeiro artigo está publicado na Science of the Total Environment, no qual analisamos
 a diferença entre as comunidades microbianas de aquíferos pelo planeta e identificamos que essa diversidade é influenciada pela paisagem, mais do que por proximidade geográfica. 
 
+A seguir, um dos gráficos que auxiliei a elaborar para o artigo, e que ilustra a diferença entre comunidades microbianas em classes diferentes de aquíferos:
+
+[]!(https://github.com/MeirellesLab/aquifer_metagenomes/blob/master/outputs/Figures/abundant_phyla.pdf)
+
 Neste trabalho utilizamos os pacotes de geoprocessamento do R:
 - geosphere(1.514)
 - psych(2.2.9)
@@ -24,7 +28,9 @@ O repositório do código utilizado para análise está disponível no GitHub:
 https://github.com/MeirellesLab/aquifer_metagenomes/tree/master
 
 Em um segundo artigo, publicado na Microbial Ecology, expandimos nossa base de dados públicos e incluimos 9 ecossistemas para avaliarmos os padrões de estrutura microbiana no planeta com atenção especial para táxons recém descobertos.
-Nossa principal análise geoespacial foi a avaliação da diversidade e abundância destes novos grupos em relação à latitude e longitude, utilizando mogelod aditivos generalizados (GAMs).
+Nossa principal análise geoespacial foi a avaliação da diversidade e abundância destes novos grupos em relação à latitude e longitude, utilizando mogelod aditivos generalizados (GAMs), ilustrado no gráfico a seguir:  
+
+![](https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/blob/main/results/figures/panel_2_edited.svg)
 
 O repositório do código utilizado para curadoria dos dados que compuseram este estudo está disponível no GitHub:
 https://github.com/MeirellesLab/metagenomic_public_database

@@ -34,7 +34,7 @@ Nossa principal análise geoespacial foi a avaliação da diversidade e abundân
 
 Os repositórios dos códigos utilizados para curadoria e análise dos dados que compuseram este estudo está disponível no GitHub:
 - https://github.com/MeirellesLab/metagenomic_public_database
-- https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/tree/main
+- https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/tree/main  
 obs: o segundo repositório foi re-upado, então não estão presentes os meus commits, mas meu nome pode ser verificado na autoria dos códigos.
 
 

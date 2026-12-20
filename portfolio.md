@@ -1,5 +1,5 @@
-# Portfolio de Ciência de Dados
-Portfolio desenvolvido por Leonardo Brait, com objetivos de apresentar produtos
+# Portfólio de ciências de dados e ambientais
+Portfolio desenvolvido por Leonardo Brait, com o objetivo de apresentar produtos
 autorais para seleção de bolsista para o projeto KISANGA-Q e GE-TERRAS QUILOMBOLAS
 
 ## Análises baseadas em bancos de dados públicos.
@@ -32,7 +32,8 @@ Nossa principal análise geoespacial foi a avaliação da diversidade e abundân
 
 Os repositórios dos códigos utilizados para curadoria e análise dos dados que compuseram este estudo está disponível no GitHub:
 - https://github.com/MeirellesLab/metagenomic_public_database
-- https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/tree/main  
+- https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/tree/main   
+
 obs: o segundo repositório foi re-upado, então não estão presentes os meus commits, mas meu nome pode ser verificado na autoria dos códigos.
 
 

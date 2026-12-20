@@ -22,7 +22,7 @@ Isto aliado às bases de dados:
 - WorldClim 2.1 para clima
 - SoilGrids para propriedades dos solos.
 
-O repositório com os códigos utilizados nas análises está disponível no GitHub:  
+A criação e manutenção do repositório do projeto é de minha autoria e está disponível no GitHub:  
 https://github.com/MeirellesLab/aquifer_metagenomes/tree/master
 
 Em um segundo artigo, publicado na Microbial Ecology (https://10.1007/s00248-025-02595-0), expandimos nossa base de dados públicos e incluimos nove ecossistemas para avaliarmos os padrões de estrutura microbiana no planeta com atenção especial para táxons recém descobertos. Neste trabalho, participei ativamente da curadoria minunciosa dos dados obtidos em bases públicas, e também da análise estatística univariada e multivariada.
@@ -30,8 +30,10 @@ Nossa principal análise geoespacial foi a avaliação da diversidade e abundân
 
 ![](https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/blob/main/results/figures/panel_2_edited.svg)
 
-Os repositórios dos códigos utilizados para curadoria e análise dos dados que compuseram este estudo está disponível no GitHub:
+Os repositórios dos códigos utilizados para curadoria de dados é de minha autoria e consta no link abaixo:
 - https://github.com/MeirellesLab/metagenomic_public_database
+
+Um segundo repositório, com os códigos utilizados para análise estatística e geoespacial, tem minha contribuição e está disponível no link abaixo:
 - https://github.com/MeirellesLab/CPR_and_DPANN_global_overview_paper/tree/main   
 
 obs: o segundo repositório foi _re-upado_, então não estão presentes os meus _commits_, mas meu nome pode ser verificado na autoria dos códigos.
